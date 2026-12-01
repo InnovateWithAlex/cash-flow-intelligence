@@ -1,0 +1,4 @@
+Observed environment: 3.13.5 / linux
+Resolved 33 distributions from installed metadata. Missing: []. Version mismatches: [].
+No package binaries included. This inventory is not a portable lock. Windows markers, separately installed compiler/browser/FFmpeg and exact Windows wheels must be checked separately.
+Metadata without installed notice files: openpyxl, et-xmlfile

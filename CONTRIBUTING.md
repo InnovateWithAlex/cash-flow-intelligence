@@ -1,0 +1,5 @@
+# Development and contribution guidance
+
+Work in a separate private development repository or feature branch. Do not edit frozen release archives. Keep changes small and meaningful: financial logic, tests, interface or documentation. Run the test suite, rebuild TypeScript when it changes, and review staged files before committing. Document changed assumptions and any visual or behavioural changes. Use synthetic fixtures only; never commit private data, credentials, virtual environments, downloaded dependency binaries or unrelated code.
+
+A public release must originate from an independently reviewed clean snapshot, not from a visibility change of a private development repository. Check every commit, author email, tracked file, image and tag before publishing. Update the changelog; use semantic versions (major/minor/patch) independently of episode numbers. The original source is licensed under MIT; preserve applicable upstream notices. Publication of a new release requires the maintainer’s approval. No publication is authorised by this file.

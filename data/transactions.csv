@@ -1,0 +1,10 @@
+id,day,description,type,amount,delayable
+P01,2,Supplier settlement,commitment,25000.00,false
+P02,4,Payroll,commitment,20000.00,false
+P03,6,Materials purchase,commitment,25000.00,false
+R01,7,Major customer invoice,receipt,60000.00,true
+P04,9,Production subcontractor,commitment,30000.00,false
+P05,12,Tax and utilities,commitment,20000.00,false
+P06,16,Equipment instalment,commitment,10000.00,false
+R02,21,Customer B settlement,receipt,20000.00,false
+R03,25,Customer C settlement,receipt,25000.00,false
